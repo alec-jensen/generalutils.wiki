@@ -1,0 +1,1 @@
+Welcome to the generalutils wiki! This wiki will show a few useful tips as well as some q&a!
